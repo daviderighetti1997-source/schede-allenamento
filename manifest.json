@@ -1,0 +1,17 @@
+{
+  "name": "Schede Allenamento",
+  "short_name": "Schede",
+  "description": "Crea schede di allenamento, gestisci i clienti e stampa il PDF. Funziona anche offline.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EDEFF2",
+  "theme_color": "#1F4FE0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
